@@ -67,6 +67,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0941-sort-array-by-parity](https://github.com/adicodeswell/DSAprep/tree/master/0941-sort-array-by-parity) |
 | [0943-sum-of-subarray-minimums](https://github.com/adicodeswell/DSAprep/tree/master/0943-sum-of-subarray-minimums) |
 | [0992-subarrays-with-k-different-integers](https://github.com/adicodeswell/DSAprep/tree/master/0992-subarrays-with-k-different-integers) |
+| [1020-number-of-enclaves](https://github.com/adicodeswell/DSAprep/tree/master/1020-number-of-enclaves) |
 | [1046-last-stone-weight](https://github.com/adicodeswell/DSAprep/tree/master/1046-last-stone-weight) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/adicodeswell/DSAprep/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1052-grumpy-bookstore-owner](https://github.com/adicodeswell/DSAprep/tree/master/1052-grumpy-bookstore-owner) |
@@ -537,6 +538,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0695-max-area-of-island](https://github.com/adicodeswell/DSAprep/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/adicodeswell/DSAprep/tree/master/0733-flood-fill) |
 | [0975-range-sum-of-bst](https://github.com/adicodeswell/DSAprep/tree/master/0975-range-sum-of-bst) |
+| [1020-number-of-enclaves](https://github.com/adicodeswell/DSAprep/tree/master/1020-number-of-enclaves) |
 | [1035-cousins-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1035-cousins-in-binary-tree) |
 | [1116-maximum-level-sum-of-a-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1116-maximum-level-sum-of-a-binary-tree) |
 | [1254-deepest-leaves-sum](https://github.com/adicodeswell/DSAprep/tree/master/1254-deepest-leaves-sum) |
@@ -600,6 +602,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0547-number-of-provinces](https://github.com/adicodeswell/DSAprep/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/adicodeswell/DSAprep/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/adicodeswell/DSAprep/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/adicodeswell/DSAprep/tree/master/1020-number-of-enclaves) |
 | [1035-cousins-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1035-cousins-in-binary-tree) |
 | [1116-maximum-level-sum-of-a-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1116-maximum-level-sum-of-a-binary-tree) |
 | [1254-deepest-leaves-sum](https://github.com/adicodeswell/DSAprep/tree/master/1254-deepest-leaves-sum) |
@@ -721,6 +724,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/adicodeswell/DSAprep/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0695-max-area-of-island](https://github.com/adicodeswell/DSAprep/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/adicodeswell/DSAprep/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/adicodeswell/DSAprep/tree/master/1020-number-of-enclaves) |
 | [1463-the-k-weakest-rows-in-a-matrix](https://github.com/adicodeswell/DSAprep/tree/master/1463-the-k-weakest-rows-in-a-matrix) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/adicodeswell/DSAprep/tree/master/2125-number-of-laser-beams-in-a-bank) |
 ## String Matching
@@ -925,6 +929,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/adicodeswell/DSAprep/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/adicodeswell/DSAprep/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/adicodeswell/DSAprep/tree/master/0695-max-area-of-island) |
+| [1020-number-of-enclaves](https://github.com/adicodeswell/DSAprep/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
