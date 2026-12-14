@@ -200,6 +200,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/adicodeswell/DSAprep/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2841-maximum-sum-of-almost-unique-subarray](https://github.com/adicodeswell/DSAprep/tree/master/2841-maximum-sum-of-almost-unique-subarray) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/adicodeswell/DSAprep/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
+| [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/adicodeswell/DSAprep/tree/master/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/adicodeswell/DSAprep/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3945-digit-frequency-score](https://github.com/adicodeswell/DSAprep/tree/master/3945-digit-frequency-score) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/adicodeswell/DSAprep/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -319,6 +320,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2841-maximum-sum-of-almost-unique-subarray](https://github.com/adicodeswell/DSAprep/tree/master/2841-maximum-sum-of-almost-unique-subarray) |
 | [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/adicodeswell/DSAprep/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3208-alternating-groups-ii](https://github.com/adicodeswell/DSAprep/tree/master/3208-alternating-groups-ii) |
+| [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/adicodeswell/DSAprep/tree/master/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -397,6 +399,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2727-number-of-senior-citizens](https://github.com/adicodeswell/DSAprep/tree/master/2727-number-of-senior-citizens) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/adicodeswell/DSAprep/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3280-convert-date-to-binary](https://github.com/adicodeswell/DSAprep/tree/master/3280-convert-date-to-binary) |
+| [3305-count-of-substrings-containing-every-vowel-and-k-consonants-i](https://github.com/adicodeswell/DSAprep/tree/master/3305-count-of-substrings-containing-every-vowel-and-k-consonants-i) |
 | [3379-score-of-a-string](https://github.com/adicodeswell/DSAprep/tree/master/3379-score-of-a-string) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/adicodeswell/DSAprep/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adicodeswell/DSAprep/tree/master/3561-resulting-string-after-adjacent-removals) |
