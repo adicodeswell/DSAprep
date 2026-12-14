@@ -65,6 +65,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0848-shifting-letters](https://github.com/adicodeswell/DSAprep/tree/master/0848-shifting-letters) |
 | [0853-car-fleet](https://github.com/adicodeswell/DSAprep/tree/master/0853-car-fleet) |
 | [0881-boats-to-save-people](https://github.com/adicodeswell/DSAprep/tree/master/0881-boats-to-save-people) |
+| [0896-monotonic-array](https://github.com/adicodeswell/DSAprep/tree/master/0896-monotonic-array) |
 | [0940-fruit-into-baskets](https://github.com/adicodeswell/DSAprep/tree/master/0940-fruit-into-baskets) |
 | [0941-sort-array-by-parity](https://github.com/adicodeswell/DSAprep/tree/master/0941-sort-array-by-parity) |
 | [0943-sum-of-subarray-minimums](https://github.com/adicodeswell/DSAprep/tree/master/0943-sum-of-subarray-minimums) |
