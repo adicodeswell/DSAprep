@@ -80,6 +80,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1207-unique-number-of-occurrences](https://github.com/adicodeswell/DSAprep/tree/master/1207-unique-number-of-occurrences) |
 | [1231-replace-elements-with-greatest-element-on-right-side](https://github.com/adicodeswell/DSAprep/tree/master/1231-replace-elements-with-greatest-element-on-right-side) |
 | [1248-count-number-of-nice-subarrays](https://github.com/adicodeswell/DSAprep/tree/master/1248-count-number-of-nice-subarrays) |
+| [1254-number-of-closed-islands](https://github.com/adicodeswell/DSAprep/tree/master/1254-number-of-closed-islands) |
 | [1305-number-of-visible-people-in-a-queue](https://github.com/adicodeswell/DSAprep/tree/master/1305-number-of-visible-people-in-a-queue) |
 | [1330-longest-arithmetic-subsequence-of-given-difference](https://github.com/adicodeswell/DSAprep/tree/master/1330-longest-arithmetic-subsequence-of-given-difference) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/adicodeswell/DSAprep/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -562,6 +563,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1035-cousins-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1035-cousins-in-binary-tree) |
 | [1116-maximum-level-sum-of-a-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1116-maximum-level-sum-of-a-binary-tree) |
 | [1254-deepest-leaves-sum](https://github.com/adicodeswell/DSAprep/tree/master/1254-deepest-leaves-sum) |
+| [1254-number-of-closed-islands](https://github.com/adicodeswell/DSAprep/tree/master/1254-number-of-closed-islands) |
 | [1544-count-good-nodes-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1544-count-good-nodes-in-binary-tree) |
 | [1905-count-sub-islands](https://github.com/adicodeswell/DSAprep/tree/master/1905-count-sub-islands) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/adicodeswell/DSAprep/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -628,6 +630,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1035-cousins-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1035-cousins-in-binary-tree) |
 | [1116-maximum-level-sum-of-a-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1116-maximum-level-sum-of-a-binary-tree) |
 | [1254-deepest-leaves-sum](https://github.com/adicodeswell/DSAprep/tree/master/1254-deepest-leaves-sum) |
+| [1254-number-of-closed-islands](https://github.com/adicodeswell/DSAprep/tree/master/1254-number-of-closed-islands) |
 | [1544-count-good-nodes-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1544-count-good-nodes-in-binary-tree) |
 | [1905-count-sub-islands](https://github.com/adicodeswell/DSAprep/tree/master/1905-count-sub-islands) |
 | [2493-reverse-odd-levels-of-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/2493-reverse-odd-levels-of-binary-tree) |
@@ -754,6 +757,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0695-max-area-of-island](https://github.com/adicodeswell/DSAprep/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/adicodeswell/DSAprep/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/adicodeswell/DSAprep/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/adicodeswell/DSAprep/tree/master/1254-number-of-closed-islands) |
 | [1463-the-k-weakest-rows-in-a-matrix](https://github.com/adicodeswell/DSAprep/tree/master/1463-the-k-weakest-rows-in-a-matrix) |
 | [1905-count-sub-islands](https://github.com/adicodeswell/DSAprep/tree/master/1905-count-sub-islands) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/adicodeswell/DSAprep/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -961,6 +965,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0547-number-of-provinces](https://github.com/adicodeswell/DSAprep/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/adicodeswell/DSAprep/tree/master/0695-max-area-of-island) |
 | [1020-number-of-enclaves](https://github.com/adicodeswell/DSAprep/tree/master/1020-number-of-enclaves) |
+| [1254-number-of-closed-islands](https://github.com/adicodeswell/DSAprep/tree/master/1254-number-of-closed-islands) |
 | [1905-count-sub-islands](https://github.com/adicodeswell/DSAprep/tree/master/1905-count-sub-islands) |
 ## Graph Theory
 |  |
