@@ -726,6 +726,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/adicodeswell/DSAprep/tree/master/1578-minimum-time-to-make-rope-colorful) |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/adicodeswell/DSAprep/tree/master/1653-minimum-deletions-to-make-string-balanced) |
 | [2262-solving-questions-with-brainpower](https://github.com/adicodeswell/DSAprep/tree/master/2262-solving-questions-with-brainpower) |
+| [3747-count-distinct-integers-after-removing-zeros](https://github.com/adicodeswell/DSAprep/tree/master/3747-count-distinct-integers-after-removing-zeros) |
 ## Backtracking
 |  |
 | ------- |
@@ -834,6 +835,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3516-find-closest-person](https://github.com/adicodeswell/DSAprep/tree/master/3516-find-closest-person) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/adicodeswell/DSAprep/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/adicodeswell/DSAprep/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3747-count-distinct-integers-after-removing-zeros](https://github.com/adicodeswell/DSAprep/tree/master/3747-count-distinct-integers-after-removing-zeros) |
 | [3783-mirror-distance-of-an-integer](https://github.com/adicodeswell/DSAprep/tree/master/3783-mirror-distance-of-an-integer) |
 | [3945-digit-frequency-score](https://github.com/adicodeswell/DSAprep/tree/master/3945-digit-frequency-score) |
 | [3959-check-good-integer](https://github.com/adicodeswell/DSAprep/tree/master/3959-check-good-integer) |
