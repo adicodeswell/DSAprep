@@ -109,6 +109,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/adicodeswell/DSAprep/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1905-count-sub-islands](https://github.com/adicodeswell/DSAprep/tree/master/1905-count-sub-islands) |
 | [1980-find-unique-binary-string](https://github.com/adicodeswell/DSAprep/tree/master/1980-find-unique-binary-string) |
+| [1992-find-all-groups-of-farmland](https://github.com/adicodeswell/DSAprep/tree/master/1992-find-all-groups-of-farmland) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/adicodeswell/DSAprep/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2094-remove-stones-to-minimize-the-total](https://github.com/adicodeswell/DSAprep/tree/master/2094-remove-stones-to-minimize-the-total) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/adicodeswell/DSAprep/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
@@ -586,6 +587,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1267-count-servers-that-communicate](https://github.com/adicodeswell/DSAprep/tree/master/1267-count-servers-that-communicate) |
 | [1544-count-good-nodes-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1544-count-good-nodes-in-binary-tree) |
 | [1905-count-sub-islands](https://github.com/adicodeswell/DSAprep/tree/master/1905-count-sub-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/adicodeswell/DSAprep/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/adicodeswell/DSAprep/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2493-reverse-odd-levels-of-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/2493-reverse-odd-levels-of-binary-tree) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/adicodeswell/DSAprep/tree/master/2658-maximum-number-of-fish-in-a-grid) |
@@ -656,6 +658,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1267-count-servers-that-communicate](https://github.com/adicodeswell/DSAprep/tree/master/1267-count-servers-that-communicate) |
 | [1544-count-good-nodes-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1544-count-good-nodes-in-binary-tree) |
 | [1905-count-sub-islands](https://github.com/adicodeswell/DSAprep/tree/master/1905-count-sub-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/adicodeswell/DSAprep/tree/master/1992-find-all-groups-of-farmland) |
 | [2493-reverse-odd-levels-of-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/2493-reverse-odd-levels-of-binary-tree) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/adicodeswell/DSAprep/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## Two Pointers
@@ -790,6 +793,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1463-the-k-weakest-rows-in-a-matrix](https://github.com/adicodeswell/DSAprep/tree/master/1463-the-k-weakest-rows-in-a-matrix) |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/adicodeswell/DSAprep/tree/master/1582-special-positions-in-a-binary-matrix) |
 | [1905-count-sub-islands](https://github.com/adicodeswell/DSAprep/tree/master/1905-count-sub-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/adicodeswell/DSAprep/tree/master/1992-find-all-groups-of-farmland) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/adicodeswell/DSAprep/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/adicodeswell/DSAprep/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 ## String Matching
