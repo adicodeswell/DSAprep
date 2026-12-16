@@ -830,6 +830,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0279-perfect-squares](https://github.com/adicodeswell/DSAprep/tree/master/0279-perfect-squares) |
 | [0343-integer-break](https://github.com/adicodeswell/DSAprep/tree/master/0343-integer-break) |
 | [0412-fizz-buzz](https://github.com/adicodeswell/DSAprep/tree/master/0412-fizz-buzz) |
+| [0593-valid-square](https://github.com/adicodeswell/DSAprep/tree/master/0593-valid-square) |
 | [1248-count-number-of-nice-subarrays](https://github.com/adicodeswell/DSAprep/tree/master/1248-count-number-of-nice-subarrays) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/adicodeswell/DSAprep/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1323-maximum-69-number](https://github.com/adicodeswell/DSAprep/tree/master/1323-maximum-69-number) |
@@ -1023,4 +1024,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0881-boats-to-save-people](https://github.com/adicodeswell/DSAprep/tree/master/0881-boats-to-save-people) |
+## Geometry
+|  |
+| ------- |
+| [0593-valid-square](https://github.com/adicodeswell/DSAprep/tree/master/0593-valid-square) |
 <!---LeetCode Topics End-->
