@@ -363,6 +363,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/adicodeswell/DSAprep/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0006-zigzag-conversion](https://github.com/adicodeswell/DSAprep/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/adicodeswell/DSAprep/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/adicodeswell/DSAprep/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/adicodeswell/DSAprep/tree/master/0022-generate-parentheses) |
