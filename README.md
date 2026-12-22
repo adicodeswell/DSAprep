@@ -576,6 +576,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0783-search-in-a-binary-search-tree](https://github.com/adicodeswell/DSAprep/tree/master/0783-search-in-a-binary-search-tree) |
 | [0784-insert-into-a-binary-search-tree](https://github.com/adicodeswell/DSAprep/tree/master/0784-insert-into-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/adicodeswell/DSAprep/tree/master/0872-leaf-similar-trees) |
+| [0965-univalued-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/0965-univalued-binary-tree) |
 | [0975-range-sum-of-bst](https://github.com/adicodeswell/DSAprep/tree/master/0975-range-sum-of-bst) |
 | [1035-cousins-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1035-cousins-in-binary-tree) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/adicodeswell/DSAprep/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
@@ -613,6 +614,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0695-max-area-of-island](https://github.com/adicodeswell/DSAprep/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/adicodeswell/DSAprep/tree/master/0733-flood-fill) |
 | [0872-leaf-similar-trees](https://github.com/adicodeswell/DSAprep/tree/master/0872-leaf-similar-trees) |
+| [0965-univalued-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/0965-univalued-binary-tree) |
 | [0975-range-sum-of-bst](https://github.com/adicodeswell/DSAprep/tree/master/0975-range-sum-of-bst) |
 | [1020-number-of-enclaves](https://github.com/adicodeswell/DSAprep/tree/master/1020-number-of-enclaves) |
 | [1035-cousins-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1035-cousins-in-binary-tree) |
@@ -657,6 +659,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0783-search-in-a-binary-search-tree](https://github.com/adicodeswell/DSAprep/tree/master/0783-search-in-a-binary-search-tree) |
 | [0784-insert-into-a-binary-search-tree](https://github.com/adicodeswell/DSAprep/tree/master/0784-insert-into-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/adicodeswell/DSAprep/tree/master/0872-leaf-similar-trees) |
+| [0965-univalued-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/0965-univalued-binary-tree) |
 | [0975-range-sum-of-bst](https://github.com/adicodeswell/DSAprep/tree/master/0975-range-sum-of-bst) |
 | [1035-cousins-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1035-cousins-in-binary-tree) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/adicodeswell/DSAprep/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
@@ -685,6 +688,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0547-number-of-provinces](https://github.com/adicodeswell/DSAprep/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/adicodeswell/DSAprep/tree/master/0695-max-area-of-island) |
 | [0733-flood-fill](https://github.com/adicodeswell/DSAprep/tree/master/0733-flood-fill) |
+| [0965-univalued-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/0965-univalued-binary-tree) |
 | [1020-number-of-enclaves](https://github.com/adicodeswell/DSAprep/tree/master/1020-number-of-enclaves) |
 | [1035-cousins-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1035-cousins-in-binary-tree) |
 | [1116-maximum-level-sum-of-a-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1116-maximum-level-sum-of-a-binary-tree) |
