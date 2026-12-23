@@ -587,6 +587,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0872-leaf-similar-trees](https://github.com/adicodeswell/DSAprep/tree/master/0872-leaf-similar-trees) |
 | [0965-univalued-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/0965-univalued-binary-tree) |
 | [0975-range-sum-of-bst](https://github.com/adicodeswell/DSAprep/tree/master/0975-range-sum-of-bst) |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/adicodeswell/DSAprep/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1035-cousins-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1035-cousins-in-binary-tree) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/adicodeswell/DSAprep/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1116-maximum-level-sum-of-a-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1116-maximum-level-sum-of-a-binary-tree) |
@@ -626,6 +627,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0965-univalued-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/0965-univalued-binary-tree) |
 | [0975-range-sum-of-bst](https://github.com/adicodeswell/DSAprep/tree/master/0975-range-sum-of-bst) |
 | [1020-number-of-enclaves](https://github.com/adicodeswell/DSAprep/tree/master/1020-number-of-enclaves) |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/adicodeswell/DSAprep/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1035-cousins-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1035-cousins-in-binary-tree) |
 | [1116-maximum-level-sum-of-a-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1116-maximum-level-sum-of-a-binary-tree) |
 | [1254-deepest-leaves-sum](https://github.com/adicodeswell/DSAprep/tree/master/1254-deepest-leaves-sum) |
@@ -670,6 +672,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0872-leaf-similar-trees](https://github.com/adicodeswell/DSAprep/tree/master/0872-leaf-similar-trees) |
 | [0965-univalued-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/0965-univalued-binary-tree) |
 | [0975-range-sum-of-bst](https://github.com/adicodeswell/DSAprep/tree/master/0975-range-sum-of-bst) |
+| [1026-maximum-difference-between-node-and-ancestor](https://github.com/adicodeswell/DSAprep/tree/master/1026-maximum-difference-between-node-and-ancestor) |
 | [1035-cousins-in-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1035-cousins-in-binary-tree) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/adicodeswell/DSAprep/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1116-maximum-level-sum-of-a-binary-tree](https://github.com/adicodeswell/DSAprep/tree/master/1116-maximum-level-sum-of-a-binary-tree) |
