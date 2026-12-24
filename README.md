@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0118-pascals-triangle](https://github.com/adicodeswell/DSAprep/tree/master/0118-pascals-triangle) |
 | [0120-triangle](https://github.com/adicodeswell/DSAprep/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/adicodeswell/DSAprep/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/adicodeswell/DSAprep/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/adicodeswell/DSAprep/tree/master/0130-surrounded-regions) |
 | [0135-candy](https://github.com/adicodeswell/DSAprep/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/adicodeswell/DSAprep/tree/master/0137-single-number-ii) |
@@ -173,6 +174,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0041-first-missing-positive](https://github.com/adicodeswell/DSAprep/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/adicodeswell/DSAprep/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/adicodeswell/DSAprep/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0128-longest-consecutive-sequence](https://github.com/adicodeswell/DSAprep/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/adicodeswell/DSAprep/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/adicodeswell/DSAprep/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/adicodeswell/DSAprep/tree/master/0202-happy-number) |
@@ -1064,6 +1066,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/adicodeswell/DSAprep/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/adicodeswell/DSAprep/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/adicodeswell/DSAprep/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/adicodeswell/DSAprep/tree/master/0547-number-of-provinces) |
