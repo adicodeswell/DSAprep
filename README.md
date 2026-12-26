@@ -882,6 +882,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0224-basic-calculator](https://github.com/adicodeswell/DSAprep/tree/master/0224-basic-calculator) |
 | [0268-missing-number](https://github.com/adicodeswell/DSAprep/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/adicodeswell/DSAprep/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/adicodeswell/DSAprep/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/adicodeswell/DSAprep/tree/master/0343-integer-break) |
 | [0412-fizz-buzz](https://github.com/adicodeswell/DSAprep/tree/master/0412-fizz-buzz) |
 | [0593-valid-square](https://github.com/adicodeswell/DSAprep/tree/master/0593-valid-square) |
@@ -1035,6 +1036,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/adicodeswell/DSAprep/tree/master/0319-bulb-switcher) |
 | [2396-strictly-palindromic-number](https://github.com/adicodeswell/DSAprep/tree/master/2396-strictly-palindromic-number) |
 ## Number Theory
 |  |
