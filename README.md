@@ -33,6 +33,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0189-rotate-array](https://github.com/adicodeswell/DSAprep/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/adicodeswell/DSAprep/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/adicodeswell/DSAprep/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/adicodeswell/DSAprep/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/adicodeswell/DSAprep/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/adicodeswell/DSAprep/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/adicodeswell/DSAprep/tree/master/0217-contains-duplicate) |
@@ -885,6 +886,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0172-factorial-trailing-zeroes](https://github.com/adicodeswell/DSAprep/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/adicodeswell/DSAprep/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/adicodeswell/DSAprep/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/adicodeswell/DSAprep/tree/master/0204-count-primes) |
 | [0224-basic-calculator](https://github.com/adicodeswell/DSAprep/tree/master/0224-basic-calculator) |
 | [0268-missing-number](https://github.com/adicodeswell/DSAprep/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/adicodeswell/DSAprep/tree/master/0279-perfect-squares) |
@@ -932,6 +934,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/adicodeswell/DSAprep/tree/master/0204-count-primes) |
 | [1534-count-good-triplets](https://github.com/adicodeswell/DSAprep/tree/master/1534-count-good-triplets) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/adicodeswell/DSAprep/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/adicodeswell/DSAprep/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -1048,6 +1051,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/adicodeswell/DSAprep/tree/master/0204-count-primes) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/adicodeswell/DSAprep/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2413-smallest-even-multiple](https://github.com/adicodeswell/DSAprep/tree/master/2413-smallest-even-multiple) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/adicodeswell/DSAprep/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
@@ -1098,4 +1102,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0593-valid-square](https://github.com/adicodeswell/DSAprep/tree/master/0593-valid-square) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/adicodeswell/DSAprep/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/adicodeswell/DSAprep/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/adicodeswell/DSAprep/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
