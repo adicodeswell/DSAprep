@@ -38,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0204-count-primes](https://github.com/adicodeswell/DSAprep/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/adicodeswell/DSAprep/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/adicodeswell/DSAprep/tree/master/0213-house-robber-ii) |
+| [0216-combination-sum-iii](https://github.com/adicodeswell/DSAprep/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/adicodeswell/DSAprep/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/adicodeswell/DSAprep/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/adicodeswell/DSAprep/tree/master/0238-product-of-array-except-self) |
@@ -824,6 +825,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0090-subsets-ii](https://github.com/adicodeswell/DSAprep/tree/master/0090-subsets-ii) |
 | [0093-restore-ip-addresses](https://github.com/adicodeswell/DSAprep/tree/master/0093-restore-ip-addresses) |
 | [0131-palindrome-partitioning](https://github.com/adicodeswell/DSAprep/tree/master/0131-palindrome-partitioning) |
+| [0216-combination-sum-iii](https://github.com/adicodeswell/DSAprep/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/adicodeswell/DSAprep/tree/master/0257-binary-tree-paths) |
 | [0784-letter-case-permutation](https://github.com/adicodeswell/DSAprep/tree/master/0784-letter-case-permutation) |
 | [1160-letter-tile-possibilities](https://github.com/adicodeswell/DSAprep/tree/master/1160-letter-tile-possibilities) |
