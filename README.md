@@ -420,6 +420,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0768-partition-labels](https://github.com/adicodeswell/DSAprep/tree/master/0768-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/adicodeswell/DSAprep/tree/master/0771-jewels-and-stones) |
 | [0778-reorganize-string](https://github.com/adicodeswell/DSAprep/tree/master/0778-reorganize-string) |
+| [0784-letter-case-permutation](https://github.com/adicodeswell/DSAprep/tree/master/0784-letter-case-permutation) |
 | [0812-rotate-string](https://github.com/adicodeswell/DSAprep/tree/master/0812-rotate-string) |
 | [0848-shifting-letters](https://github.com/adicodeswell/DSAprep/tree/master/0848-shifting-letters) |
 | [0874-backspace-string-compare](https://github.com/adicodeswell/DSAprep/tree/master/0874-backspace-string-compare) |
@@ -822,6 +823,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0093-restore-ip-addresses](https://github.com/adicodeswell/DSAprep/tree/master/0093-restore-ip-addresses) |
 | [0131-palindrome-partitioning](https://github.com/adicodeswell/DSAprep/tree/master/0131-palindrome-partitioning) |
 | [0257-binary-tree-paths](https://github.com/adicodeswell/DSAprep/tree/master/0257-binary-tree-paths) |
+| [0784-letter-case-permutation](https://github.com/adicodeswell/DSAprep/tree/master/0784-letter-case-permutation) |
 | [1160-letter-tile-possibilities](https://github.com/adicodeswell/DSAprep/tree/master/1160-letter-tile-possibilities) |
 | [1980-find-unique-binary-string](https://github.com/adicodeswell/DSAprep/tree/master/1980-find-unique-binary-string) |
 | [2698-find-the-punishment-number-of-an-integer](https://github.com/adicodeswell/DSAprep/tree/master/2698-find-the-punishment-number-of-an-integer) |
@@ -959,6 +961,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0338-counting-bits](https://github.com/adicodeswell/DSAprep/tree/master/0338-counting-bits) |
 | [0397-integer-replacement](https://github.com/adicodeswell/DSAprep/tree/master/0397-integer-replacement) |
 | [0645-set-mismatch](https://github.com/adicodeswell/DSAprep/tree/master/0645-set-mismatch) |
+| [0784-letter-case-permutation](https://github.com/adicodeswell/DSAprep/tree/master/0784-letter-case-permutation) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/adicodeswell/DSAprep/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/adicodeswell/DSAprep/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Pigeonhole Principle
