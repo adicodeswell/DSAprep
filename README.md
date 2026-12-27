@@ -413,6 +413,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0412-fizz-buzz](https://github.com/adicodeswell/DSAprep/tree/master/0412-fizz-buzz) |
 | [0424-longest-repeating-character-replacement](https://github.com/adicodeswell/DSAprep/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/adicodeswell/DSAprep/tree/master/0443-string-compression) |
+| [0516-longest-palindromic-subsequence](https://github.com/adicodeswell/DSAprep/tree/master/0516-longest-palindromic-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/adicodeswell/DSAprep/tree/master/0678-valid-parenthesis-string) |
 | [0768-partition-labels](https://github.com/adicodeswell/DSAprep/tree/master/0768-partition-labels) |
 | [0771-jewels-and-stones](https://github.com/adicodeswell/DSAprep/tree/master/0771-jewels-and-stones) |
@@ -790,6 +791,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0343-integer-break](https://github.com/adicodeswell/DSAprep/tree/master/0343-integer-break) |
 | [0397-integer-replacement](https://github.com/adicodeswell/DSAprep/tree/master/0397-integer-replacement) |
 | [0403-frog-jump](https://github.com/adicodeswell/DSAprep/tree/master/0403-frog-jump) |
+| [0516-longest-palindromic-subsequence](https://github.com/adicodeswell/DSAprep/tree/master/0516-longest-palindromic-subsequence) |
 | [0646-maximum-length-of-pair-chain](https://github.com/adicodeswell/DSAprep/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/adicodeswell/DSAprep/tree/master/0678-valid-parenthesis-string) |
 | [0740-delete-and-earn](https://github.com/adicodeswell/DSAprep/tree/master/0740-delete-and-earn) |
