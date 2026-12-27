@@ -387,6 +387,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/adicodeswell/DSAprep/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/adicodeswell/DSAprep/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/adicodeswell/DSAprep/tree/master/0006-zigzag-conversion) |
 | [0012-integer-to-roman](https://github.com/adicodeswell/DSAprep/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/adicodeswell/DSAprep/tree/master/0020-valid-parentheses) |
@@ -724,6 +725,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/adicodeswell/DSAprep/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/adicodeswell/DSAprep/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/adicodeswell/DSAprep/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adicodeswell/DSAprep/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -774,6 +776,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/adicodeswell/DSAprep/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/adicodeswell/DSAprep/tree/master/0022-generate-parentheses) |
 | [0045-jump-game-ii](https://github.com/adicodeswell/DSAprep/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/adicodeswell/DSAprep/tree/master/0055-jump-game) |
@@ -1116,4 +1119,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/adicodeswell/DSAprep/tree/master/0204-count-primes) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/adicodeswell/DSAprep/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
