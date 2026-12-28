@@ -57,6 +57,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0456-132-pattern](https://github.com/adicodeswell/DSAprep/tree/master/0456-132-pattern) |
 | [0457-circular-array-loop](https://github.com/adicodeswell/DSAprep/tree/master/0457-circular-array-loop) |
 | [0485-max-consecutive-ones](https://github.com/adicodeswell/DSAprep/tree/master/0485-max-consecutive-ones) |
+| [0491-non-decreasing-subsequences](https://github.com/adicodeswell/DSAprep/tree/master/0491-non-decreasing-subsequences) |
 | [0496-next-greater-element-i](https://github.com/adicodeswell/DSAprep/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/adicodeswell/DSAprep/tree/master/0503-next-greater-element-ii) |
 | [0526-beautiful-arrangement](https://github.com/adicodeswell/DSAprep/tree/master/0526-beautiful-arrangement) |
@@ -198,6 +199,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0424-longest-repeating-character-replacement](https://github.com/adicodeswell/DSAprep/tree/master/0424-longest-repeating-character-replacement) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/adicodeswell/DSAprep/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0457-circular-array-loop](https://github.com/adicodeswell/DSAprep/tree/master/0457-circular-array-loop) |
+| [0491-non-decreasing-subsequences](https://github.com/adicodeswell/DSAprep/tree/master/0491-non-decreasing-subsequences) |
 | [0496-next-greater-element-i](https://github.com/adicodeswell/DSAprep/tree/master/0496-next-greater-element-i) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/adicodeswell/DSAprep/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/adicodeswell/DSAprep/tree/master/0560-subarray-sum-equals-k) |
@@ -835,6 +837,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0131-palindrome-partitioning](https://github.com/adicodeswell/DSAprep/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/adicodeswell/DSAprep/tree/master/0216-combination-sum-iii) |
 | [0257-binary-tree-paths](https://github.com/adicodeswell/DSAprep/tree/master/0257-binary-tree-paths) |
+| [0491-non-decreasing-subsequences](https://github.com/adicodeswell/DSAprep/tree/master/0491-non-decreasing-subsequences) |
 | [0526-beautiful-arrangement](https://github.com/adicodeswell/DSAprep/tree/master/0526-beautiful-arrangement) |
 | [0784-letter-case-permutation](https://github.com/adicodeswell/DSAprep/tree/master/0784-letter-case-permutation) |
 | [1160-letter-tile-possibilities](https://github.com/adicodeswell/DSAprep/tree/master/1160-letter-tile-possibilities) |
@@ -974,6 +977,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0287-find-the-duplicate-number](https://github.com/adicodeswell/DSAprep/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/adicodeswell/DSAprep/tree/master/0338-counting-bits) |
 | [0397-integer-replacement](https://github.com/adicodeswell/DSAprep/tree/master/0397-integer-replacement) |
+| [0491-non-decreasing-subsequences](https://github.com/adicodeswell/DSAprep/tree/master/0491-non-decreasing-subsequences) |
 | [0526-beautiful-arrangement](https://github.com/adicodeswell/DSAprep/tree/master/0526-beautiful-arrangement) |
 | [0645-set-mismatch](https://github.com/adicodeswell/DSAprep/tree/master/0645-set-mismatch) |
 | [0784-letter-case-permutation](https://github.com/adicodeswell/DSAprep/tree/master/0784-letter-case-permutation) |
