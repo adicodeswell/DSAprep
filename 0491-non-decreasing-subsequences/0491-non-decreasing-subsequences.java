@@ -15,6 +15,11 @@ class Solution {
 
         boolean[] used = new boolean[201]; // this thing is wired I was not able to think this
 
+        // basically instead of using 
+        // if(nums[i] == nums[i-1]) continue; 
+        // we use this used array
+        // because the array is not sorted and the same character can appear again so we maintain
+        // this used array as a reference.
         for (int i = idx; i < nums.length; i++) {
             if (used[nums[i] + 100]) continue;
 
